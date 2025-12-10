@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Washing Machine Products</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#f2f2f2;
+}
+
+.container{
+    max-width:1300px;
+    margin:auto;
+    padding:20px;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.product-card{
+    background:white;
+    padding:15px;
+    border-radius:8px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.product-card:hover{
+    transform:translateY(-5px);
+}
+
+.product-card img{
+    width:100%;
+    height:220px;
+    object-fit:contain;
+}
+
+.product-title{
+    font-size:14px;
+    color:#007185;
+    margin:10px 0;
+    height:40px;
+    overflow:hidden;
+}
+
+.rating{
+    color:#ffa41c;
+    font-size:14px;
+}
+
+.rating span{
+    color:#555;
+    margin-left:5px;
+}
+
+.price{
+    font-size:20px;
+    font-weight:bold;
+}
+
+.mrp{
+    font-size:13px;
+    color:gray;
+    text-decoration:line-through;
+}
+
+.offer{
+    color:#cc0c39;
+    font-size:13px;
+    font-weight:bold;
+}
+
+.badges{
+    display:flex;
+    gap:8px;
+    margin-top:6px;
+    align-items:center;
+}
+
+.prime{
+    color:#00a8e1;
+    font-weight:bold;
+    font-size:14px;
+}
+
+.save{
+    background:#e6f0ff;
+    color:#0052cc;
+    padding:3px 8px;
+    border-radius:4px;
+    font-size:12px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<div class="products">
+<div class="product-card">
+    <img src="https://m.media-amazon.com/images/I/71g8vXno2zL._SX679_.jpg">
+    <div class="product-title">LG 7 kg 5 Star Semi-Automatic Top Loading</div>
+    <div class="rating">★★★★★ <span>276</span></div>
+    <div class="price">₹12,739</div>
+    <div class="mrp">₹13,190 (3% off)</div>
+    <div class="badges">
+        <div class="save">Save 3%</div>
+        <div class="prime">✓ prime</div>
+    </div>
+</div>
+<div class="product-card">
+    <img src="https://m.media-amazon.com/images/I/71Nn4tusbtL._SX679_.jpg">
+    <div class="product-title">LG 7 Kg Semi-Automatic Washing Machine</div>
+    <div class="rating">★★★★★ <span>2,267</span></div>
+    <div class="price">₹11,490</div>
+    <div class="mrp">₹16,090 (29% off)</div>
+    <div class="badges">
+        <div class="save">Save 28%</div>
+        <div class="prime">✓ prime</div>
+    </div>
+</div>
+
+<div class="product-card">
+    <img src="https://m.media-amazon.com/images/I/71PNEbftnKL._SX679_.jpg">
+    <div class="product-title">Whirlpool 7.5 Kg Inverter Fully-Automatic</div>
+    <div class="rating">★★★★★ <span>650</span></div>
+    <div class="price">₹24,300</div>
+    <div class="mrp">₹31,950 (23% off)</div>
+    <div class="badges">
+        <div class="save">Save 24%</div>
+        <div class="prime">✓ prime</div>
+    </div>
+</div>
+<div class="product-card">
+    <img src="https://m.media-amazon.com/images/I/81zF7l6V2OL._SX679_.jpg">
+    <div class="product-title">Whirlpool 7.5 Kg Fully-Automatic Top Load</div>
+    <div class="rating">★★★★★ <span>1,396</span></div>
+    <div class="price">₹22,290</div>
+    <div class="mrp">₹28,650 (22% off)</div>
+    <div class="badges">
+        <div class="prime">✓ prime</div>
+    </div>
+</div>
+<div class="product-card">
+    <img src="https://m.media-amazon.com/images/I/71hIfL10v2L._SX679_.jpg">
+    <div class="product-title">Whirlpool 7.5 Kg 5 Star Fully-Automatic</div>
+    <div class="rating">★★★★★ <span>128</span></div>
+    <div class="price">₹21,990</div>
+    <div class="mrp">₹26,950 (18% off)</div>
+    <div class="badges">
+        <div class="save">Save 18%</div>
+        <div class="prime">✓ prime</div>
+    </div>
+</div>
+<div class="product-card">
+    <img src="https://m.media-amazon.com/images/I/71jA7tYnw0L._SX679_.jpg">
+    <div class="product-title">Whirlpool 7.5 Kg Fully-Automatic Top Loading</div>
+    <div class="rating">★★★★★ <span>824</span></div>
+    <div class="price">₹20,310</div>
+    <div class="mrp">₹22,300 (8% off)</div>
+    <div class="badges">
+        <div class="save">Save 9%</div>
+        <div class="prime">✓ prime</div>
+    </div>
+</div>
+
+</div>
+</div>
+
+</body>
+</html>
